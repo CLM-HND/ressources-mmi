@@ -1,0 +1,19 @@
+{
+  "siteName": "MMI Pratique",
+  "tagline": "les fiches pour réussir son BUT MMI",
+  "description": "Fiches pratiques pour les étudiants en BUT MMI : réussir ses SAE, préparer ses oraux, s'organiser et prendre en main les logiciels.",
+  "url": "https://mmi-pratique.vercel.app",
+  "accent": "#3b5bff",
+  "amazonTag": "",
+  "kicker": "Fiches pour étudiants MMI",
+  "heroTitle": "Le BUT MMI, sans galérer",
+  "heroText": "SAE, oraux, organisation, logiciels : des fiches courtes et concrètes, écrites par un étudiant en MMI pour les autres.",
+  "itemsName": "fiches",
+  "nav": [["Fiches", "/"], ["À propos", "/a-propos/"]],
+  "cta": {
+    "title": "StudyOS, l'app d'organisation pensée pour les MMI",
+    "text": "Devoirs, emploi du temps, flashcards, suivi des notes et des SAE, au même endroit.",
+    "button": "Bientôt sur l'App Store",
+    "url": ""
+  }
+}
